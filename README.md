@@ -57,11 +57,12 @@ python code_editor.py
 
 ## 🧪 Starting Code (Example)
 
-```chatinput
+```bash
 print("Hello, world!")
 for i in range(5):
     print("Line", i)
 ```
+---
 
 ## 🧩 Future Enhancements
 
@@ -70,6 +71,8 @@ for i in range(5):
 - Support for multiple languages
 - Error line highlighting
 - Code auto-completion
+
+---
 
 ## 📜 License
 This project is open-source and free to use for educational purpose.
